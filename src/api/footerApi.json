@@ -1,0 +1,18 @@
+[
+    {
+        "icon" :"CiLocationOn",
+       "title" : "Find Us",
+        "details" : "pune ,mahastra "
+    },
+    {
+       "icon" : "IoMdCall",
+      "title" : "Call Us",
+        "details": "989379848"
+    },
+    {
+         "icon": "CiMail",
+       "title" : "Mail Us",
+       "details" : "contact@gmail.com"
+    }
+]
+
