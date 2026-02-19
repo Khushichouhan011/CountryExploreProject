@@ -3,7 +3,7 @@ import React from 'react'
 const Contact = () => {
     const handleFormSubmit =(formData)=>{
         const formInputData = Object.fromEntries(formData.entries());
-console.log(formInputData);
+        console.log(formInputData);
     }
   return (
    <section className='section-contact'>
